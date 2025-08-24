@@ -149,7 +149,7 @@ Neprijatelji - Enemy Fleet - 5 različitih tipova neprijateljskih zračnih brodo
 
 Nebeski pejzaž - Igra se odvija u beskrajnom nebeskom prostoru s Mode7 renderiranim 3D perspektivom. Pozadina koristi gradijent od svjetloplavog do tamnoplavog za stvaranje atmosfere. Zemlja se vidi kao daleki horizont s steampunk gradovima, tvornicama i parnim tornjevima koji ispuštaju dim. Nebo je ispunjeno s 128 oblačaka raspoređenih u 6 slojeva s naprednim parallax efektom. Oblačke variraju od bijelih do plavkastih tonova, s glow efektima i sparkle animacijama. Dalji slojevi su plavkasti i prozirni, dok su bliski slojevi topli žuti s sunčanim efektima. Cijeli okružje stvara osjećaj leta kroz steampunk svemir s dinamičnim vremenskim uvjetima i atmosferičnim svjetlosnim efektima.
 
-7. Zvuk i glazba
+# 7. Zvuk i glazba
 
 ## Zvučni efekti: Pregled zvučnih efekata u igri
 
