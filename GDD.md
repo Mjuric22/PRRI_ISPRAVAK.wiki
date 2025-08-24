@@ -241,7 +241,7 @@ Licensing i partnerships - Licenciranje steampunk estetike za merchandise proizv
 
 11. Dodaci
 
-Reference: Inspiracija iz klasičnih shoot 'em up igara (R-Type, Ikaruga) i steampunk estetike.
+Reference: Inspiracija iz klasičnih shoot 'em up igara (R-Type, Ikaruga), i steampunk estetike.
 
 Izvori i licence: Grafika i zvuk – vlastiti ili CC0/CC-BY izvori.
 
